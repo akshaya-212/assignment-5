@@ -1,0 +1,41 @@
+{
+  "tourist_places": [
+    {
+      "name": "Charminar",
+      "city": "Hyderabad",
+      "category": "Historical",
+      "cost": 100
+    },
+    {
+      "name": "Golconda Fort",
+      "city": "Hyderabad",
+      "category": "Historical",
+      "cost": 300
+    },
+    {
+      "name": "Hussain Sagar",
+      "city": "Hyderabad",
+      "category": "Nature",
+      "cost": 150
+    },
+    {
+      "name": "Ramoji Film City",
+      "city": "Hyderabad",
+      "category": "Entertainment",
+      "cost": 1200
+    }
+  ],
+
+  "food": [
+    {
+      "name": "Paradise Biryani",
+      "city": "Hyderabad",
+      "cost": 350
+    },
+    {
+      "name": "Shah Ghouse",
+      "city": "Hyderabad",
+      "cost": 300
+    }
+  ]
+}
